@@ -1,16 +1,52 @@
-# React + Vite
+## Text Translator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive text translation web application built using React.js and Tailwind CSS. It allows users to translate text from English into multiple languages using the Google Translate API through RapidAPI
 
-Currently, two official plugins are available:
+----
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Translate text from English into multiple languages.
+- Support for Hindi, Marathi, Spanish, French, German, and Japanese.
+- Real-time translation through API integration.
+- Simple and user-friendly interface.
+- Responsive design for different screen sizes.
+- Loading state while translation is in progress.
+- Input validation to prevent empty text submissions.
+----
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technology Stack
 
-## Expanding the ESLint configuration
+| Technology | Purpose |
+|---|---|
+| React.js | Building the user interface |
+| JavaScript | Application logic and API integration |
+| Tailwind CSS | Styling and responsive design |
+| Vite | Development server and build tool |
+| RapidAPI | Accessing the Google Translate API |
+| React Hooks | State management and side effects |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+----
+## React Concepts Used
+
+- "useState" – Manages input text, selected language, translated text, and loading state.
+- "async/await" – Handles asynchronous API requests.
+- "fetch()" – Sends requests to the translation API.
+- Conditional Rendering – Displays loading messages and translation results based on application state.
+  
+-----
+
+## API Integration
+
+This project uses the Google Translate API available through RapidAPI to process translation requests.
+
+- Method: POST
+- Endpoint: "/api/v1/translator/text"
+- Source language: English
+- Target language: Selected by the user
+
+
+## Internship Project
+
+Developed as part of the QSkill Frontend Development Internship to gain practical experience with React.js, Tailwind CSS, API integration, asynchronous JavaScript, and responsive web development.
